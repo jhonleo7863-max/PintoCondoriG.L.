@@ -1,0 +1,50 @@
+/* Fondo completo de la página */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-image: url('20065.webp'); /* Imagen de fondo completa */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #fff; /* Texto en blanco */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Contenedor central */
+.container {
+    background-color: rgba(0, 0, 0, 0.6); /* Fondo semi-transparente */
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 900px;
+    text-align: center;
+}
+
+/* Imagen pequeña centrada arriba */
+.logo {
+    width: 150px; /* Ajusta tamaño de la imagen */
+    height: auto;
+    margin-bottom: 20px;
+    border-radius: 10px; /* Opcional, bordes redondeados */
+    box-shadow: 0 0 15px rgba(0,0,0,0.5); /* Sombra opcional */
+}
+
+/* Botones */
+.buttons button {
+    padding: 12px 25px;
+    margin: 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #1e90ff;
+    color: white;
+    transition: background-color 0.3s;
+}
+
+.buttons button:hover {
+    background-color: #0b5ed7;
+}
